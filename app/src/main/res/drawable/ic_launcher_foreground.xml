@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Book open background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,34C24,31.8 25.8,30 28,30H50V78H28C25.8,78 24,76.2 24,74V34ZM84,34C84,31.8 82.2,30 80,30H58V78H80C82.2,78 84,76.2 84,74V34Z" />
+    <!-- Contrast center binding -->
+    <path
+        android:fillColor="#FFE2CF"
+        android:pathData="M50,30H58V78H50V30Z" />
+    <!-- Feather Quill & Pen Nib pointing down-left -->
+    <path
+        android:fillColor="#221F1B"
+        android:pathData="M40,78L32,82L36,74L56,54L60,58L40,78Z" />
+    <!-- Feather plumage -->
+    <path
+        android:fillColor="#006C5F"
+        android:pathData="M56,54C60,40 70,30 84,24C80,34 74,48 60,58L56,54Z" />
+</vector>
